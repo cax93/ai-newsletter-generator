@@ -58,7 +58,7 @@
     <div class="container">
         <h1>Unlock AI Power for Your Small Business!</h1>
         <p>Get the latest AI tools, tips, and strategies delivered weekly to your inbox. Stay ahead of the curve and boost your productivity without breaking the bank.</p>
-        <form action="/subscribe" method="post" class="signup-form">
+        <form name="contact" method="post" action="/.netlify/functions/add-subscriber" class="signup-form">
             <input type="email" name="email" placeholder="Your Email Address" required>
             <button type="submit">Subscribe Now</button>
         </form>
