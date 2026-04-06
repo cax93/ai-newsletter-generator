@@ -9,11 +9,12 @@
 ### Current Status:
 - Project directory created.
 
-### Next Steps:
-1. Define newsletter content structure and templates.
-2. Integrate Brave Search API for content sourcing.
-3. Develop AI content generation logic.
-4. Build a high-conversion landing page (static HTML/CSS).
+### Next Steps (Requires Dale's Action):
+1. **Deploy Landing Page:** Create a GitHub repo, push files, and connect to Netlify for hosting. (See instructions above)
+2. Define newsletter content structure and templates.
+3. Integrate Brave Search API for content sourcing.
+4. Develop AI content generation logic.
+5. Build a high-conversion landing page (static HTML/CSS).
 
 ## Configuration:
 
